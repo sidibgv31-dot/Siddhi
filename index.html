@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Registration Form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+        }
+        .form-box {
+            width: 400px;
+            margin: 40px auto;
+            padding: 20px;
+            background: #ffffff;
+            border-radius: 8px;
+        }
+        label {
+            font-weight: bold;
+        }
+        input, select, textarea {
+            width: 100%;
+            margin: 8px 0 15px;
+            padding: 8px;
+        }
+        .options input {
+            width: auto;
+            margin-right: 5px;
+        }
+        button {
+            width: 100%;
+            padding: 10px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            font-size: 16px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #45a049;
+        }
+    </style>
+</head>
+<body>
+
+<div class="form-box">
+    <h2>Registration Form</h2>
+
+    <form>
+        <!-- Text Input -->
+        <label>Full Name:</label>
+        <input type="text" placeholder="Enter your name" required>
+
+        <!-- Radio Buttons -->
+        <label>Gender:</label>
+        <div class="options">
+            <input type="radio" name="gender"> Male
+            <input type="radio" name="gender"> Female
+            <input type="radio" name="gender"> Other
+        </div>
+
+        <!-- Dropdown -->
+        <label>Select Course / Meal Type:</label>
+        <select>
+            <option>--Select--</option>
+            <option>Vegetarian</option>
+            <option>Non-Vegetarian</option>
+            <option>Vegan</option>
+        </select>
+
+        <!-- Checkboxes -->
+        <label>Facilities Interested:</label>
+        <div class="options">
+            <input type="checkbox"> Wi-Fi<br>
+            <input type="checkbox"> Parking<br>
+            <input type="checkbox"> Home Delivery
+        </div>
+
+        <!-- Textarea -->
+        <label>Address / Comments:</label>
+        <textarea rows="4" placeholder="Enter details here..."></textarea>
+
+        <!-- Submit Button -->
+        <button type="submit">Submit</button>
+    </form>
+</div>
+
+</body>
+</html>
